@@ -22,3 +22,6 @@ Up to 4 players
 
 Rework restart
 
+Brainstorm  enemy mechanics
+
+Brainstorm player mechanics
