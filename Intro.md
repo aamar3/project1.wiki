@@ -7,12 +7,18 @@ Purchase items via store
 Movement
 
 Shooting
+
 Damage
+
 Restart (done poorly)
+
 health bars
+
 Flip camera direction 
 
 Next on list
+
 Up to 4 players
+
 Rework restart
 
