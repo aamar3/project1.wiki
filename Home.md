@@ -16,6 +16,7 @@ This project is to a top down / iso multiplayer shooter using unity and mirror. 
 * Sync player items on connect
      * If a playerX purchases a weapon before a playerY connects it will not be represented correctly on playerY's client once connected
 * Test up to 4 players
+* Players Reconnecting
 * Refactor restart (load screen maybe)
 * Brainstorm  enemy mechanics
 * Brainstorm player mechanics
