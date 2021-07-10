@@ -5,7 +5,7 @@
 * Test up to 4 players
 * Players Reconnecting
 * Refactor restart (load screen maybe)
-* Refactor Store (extremely ugly code)
+* Refactor Store / Purchasing (extremely ugly code)
 * Brainstorm  enemy mechanics
 * Brainstorm player mechanics
 * Review DOTS and see if it should be implement in this or saved for another project
